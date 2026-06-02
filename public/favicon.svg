@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Rounded Dynamic Background Circle -->
+  <circle cx="16" cy="16" r="16" fill="#2563eb"/>
+  
+  <!-- Shopping Cart Path Geometry -->
+  <path d="M9 10h16.5l-2 9H11L9 10zm0 0l-.5-2.5A.5.5 0 008 7H5.5" 
+        fill="none" 
+        stroke="#ffffff" 
+        stroke-width="2" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+  
+  <!-- Rear Wheel -->
+  <circle cx="12.5" cy="22.5" r="1.5" fill="#ffffff"/>
+  
+  <!-- Front Wheel -->
+  <circle cx="20.5" cy="22.5" r="1.5" fill="#ffffff"/>
+</svg>
